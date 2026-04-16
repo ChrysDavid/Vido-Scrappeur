@@ -2,7 +2,7 @@ import os
 import customtkinter as ctk
 
 
-LOGO_PATH = os.path.join(os.path.dirname(__file__), "logo.png")
+LOGO_PATH = os.path.join(os.path.dirname(__file__), "assets", "logo.png")
 
 
 class SplashScreen(ctk.CTk):
@@ -27,7 +27,7 @@ class SplashScreen(ctk.CTk):
         try:
             from PIL import Image
             if os.path.exists(LOGO_PATH):
-                img = Image.open(LOGO_PATH).resize((220, 220))
+                img = Image.open(LOGO_PATH).resize((220, 220), Image.LANCZOS)
                 self._logo = ctk.CTkImage(img, size=(220, 220))
                 ctk.CTkLabel(self, image=self._logo, text="").pack(pady=(30, 8))
             else:

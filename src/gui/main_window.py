@@ -25,7 +25,7 @@ RED        = "#f85149"
 YELLOW     = "#d29922"
 # ───────────────────────────────────────────────────────────────────────────────
 
-_LOGO_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "logo.png")
+_LOGO_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "assets", "logo.png")
 
 # Modes déclarés ici — ajouter de nouveaux modes ici seulement
 MODES = [
@@ -127,9 +127,9 @@ class MainWindow(ctk.CTk):
             text_color=TEXT2, anchor="w"
         ).grid(row=2, column=1, sticky="w", pady=(0, 8))
 
-        # Séparateur vert
-        ctk.CTkFrame(parent, height=2, fg_color=GREEN).grid(
-            row=0, column=0, sticky="ew", padx=0, pady=0
+        # Séparateur sous le header pour éviter de chevaucher le logo.
+        ctk.CTkFrame(header, height=2, fg_color=GREEN).grid(
+            row=3, column=0, columnspan=2, sticky="ew", padx=0, pady=(0, 0)
         )
 
     def _build_mode_tabs(self, parent):

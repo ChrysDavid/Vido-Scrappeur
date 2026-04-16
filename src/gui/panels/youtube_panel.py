@@ -26,11 +26,17 @@ FORMATS = {
 }
 
 
-class YoutubePanel(ctk.CTkFrame):
+class YoutubePanel(ctk.CTkScrollableFrame):
     """Panel de téléchargement YouTube via yt-dlp."""
 
     def __init__(self, parent, on_log, on_stats, on_running):
-        super().__init__(parent, fg_color=BG, corner_radius=0)
+        super().__init__(
+            parent,
+            fg_color=BG,
+            corner_radius=0,
+            scrollbar_button_color=GREEN_DIM,
+            scrollbar_button_hover_color=GREEN_HV,
+        )
         self.on_log     = on_log
         self.on_stats   = on_stats
         self.on_running = on_running
