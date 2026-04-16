@@ -1,0 +1,22 @@
+# Interface graphique
+customtkinter>=5.2.0
+Pillow>=10.0.0
+
+# Web scraping - core
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+urllib3>=2.0.0
+certifi>=2024.0.0
+
+# Selenium
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# YouTube / vidéos
+yt-dlp>=2024.1.0
+
+# Progress bar (CLI)
+tqdm>=4.66.0
+
+# Standard library (incluses avec Python)
+# os, json, time, re, hashlib, threading, queue, datetime
